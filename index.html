@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task Manager</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- Background -->
+<div class="background"></div>
+<div class="dark-overlay"></div>
+
+<!-- App -->
+<div class="app">
+
+    <h1>📋 Task Manager</h1>
+
+    <div class="task-form">
+        <input type="text" id="title" placeholder="Task title...">
+        <textarea id="description" placeholder="Description (optional)"></textarea>
+        <input type="datetime-local" id="deadline">
+        <button id="addBtn">Add Task</button>
+    </div>
+
+    <h2>Your Tasks</h2>
+    <div id="taskList" class="task-list"></div>
+
+</div>
+<footer class="footer">@ADITYA </footer>
+</body>
+</html>
+
+
